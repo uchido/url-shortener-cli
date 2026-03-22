@@ -1,0 +1,20 @@
+{
+  "name": "url-shortener-cli",
+  "version": "1.0.0",
+  "description": "A command-line URL shortener application",
+  "main": "index.js",
+  "bin": {
+    "shorten": "./bin/shorten.js"
+  },
+  "scripts": {
+    "start": "node bin/shorten.js",
+    "test": "node test/test.js"
+  },
+  "keywords": ["cli", "url", "shortener", "utility"],
+  "author": "Aldos",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "axios": "^1.6.0"
+  }
+}
